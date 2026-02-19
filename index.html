@@ -1,0 +1,211 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<title>Chúc Mừng Năm Mới Cô</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Pacifico&family=Dancing+Script:wght@600&display=swap" rel="stylesheet">
+
+<style>
+body{
+    margin:0;
+    overflow:hidden;
+    background:linear-gradient(135deg,#ffdde1,#ee9ca7);
+    text-align:center;
+    color:#fff;
+}
+
+/* TIM BAY */
+.heart{
+    position:fixed;
+    bottom:-10px;
+    font-size:22px;
+    animation: floatUp linear infinite;
+    opacity:0.8;
+}
+@keyframes floatUp{
+    from{ transform:translateY(0); }
+    to{ transform:translateY(-110vh); opacity:0;}
+}
+
+/* LÁ THƯ */
+.letter{
+    position:absolute;
+    top:50%;
+    left:50%;
+    transform:translate(-50%,-50%);
+    background:white;
+    color:#ff4d88;
+    padding:50px;
+    border-radius:25px;
+    cursor:pointer;
+    box-shadow:0 0 30px #ff99cc;
+    transition:0.5s;
+}
+.letter:hover{
+    transform:translate(-50%,-50%) scale(1.1);
+}
+
+/* PHẦN CHÍNH */
+.main{
+    display:none;
+    padding-top:40px;
+}
+
+/* TIÊU ĐỀ */
+.title{
+    font-family:'Pacifico', cursive;
+    font-size:55px;
+    margin-top:20px;
+    min-height:80px;
+}
+
+/* LỜI CHÚC */
+.message{
+    font-family:'Dancing Script', cursive;
+    font-size:30px;
+    margin:20px auto;
+    width:80%;
+}
+
+/* ẢNH CHẠY */
+.film-container{
+    margin-top:80px;  /* DỊCH XUỐNG */
+    width:100%;
+    overflow:hidden;
+    white-space:nowrap;
+}
+.film{
+    display:inline-block;
+    animation: scroll 90s linear infinite;
+}
+.film img{
+    height:200px;
+    margin:10px;
+    border-radius:20px;
+    cursor:pointer;
+    transition:0.3s;
+}
+.film img:hover{
+    transform:scale(1.1);
+}
+@keyframes scroll{
+    from{ transform:translateX(0); }
+    to{ transform:translateX(-50%); }
+}
+
+/* POPUP */
+.popup{
+    display:none;
+    position:fixed;
+    top:0;
+    left:0;
+    width:100%;
+    height:100%;
+    background:rgba(0,0,0,0.9);
+    justify-content:center;
+    align-items:center;
+}
+.popup img{
+    max-width:85%;
+    max-height:85%;
+    border-radius:20px;
+}
+.close{
+    position:absolute;
+    top:20px;
+    right:40px;
+    font-size:40px;
+    color:white;
+    cursor:pointer;
+}
+</style>
+</head>
+
+<body>
+
+<!-- LÁ THƯ -->
+<div class="letter" onclick="openFilm()">
+    <h1 style="font-family:'Pacifico';">💌 Gửi cô Huệ</h1>
+    <p style="font-family:'Dancing Script';font-size:26px;">
+        Nhấn để nhận một điều dễ thương từ 11/9...
+    </p>
+</div>
+
+<div class="main" id="mainContent">
+
+<h1 class="title" id="typingTitle"></h1>
+
+<div class="message">
+Chúc cô năm mới thật nhiều sức khỏe, niềm vui và hạnh phúc.
+Cảm ơn cô vì sự tận tâm, yêu thương và những bài học quý giá cô đã dành cho chúng em. Mong cô luôn giữ nụ cười rạng rỡ và tiếp tục đồng hành cùng chúng em trên chặng đường phía trước. Chúng em luôn biết ơn và trân trọng cô thật nhiều.
+<div class="film-container">
+<div class="film">
+<img src="anh1.jpg" onclick="openPopup(this)"><img src="anh2.jpg" onclick="openPopup(this)"><img src="anh3.jpg" onclick="openPopup(this)"><img src="anh4.jpg" onclick="openPopup(this)"><img src="anh5.jpg" onclick="openPopup(this)"><img src="anh6.jpg" onclick="openPopup(this)"><img src="anh7.jpg" onclick="openPopup(this)"><img src="anh8.jpg" onclick="openPopup(this)"><img src="anh9.jpg" onclick="openPopup(this)"><img src="anh10.jpg" onclick="openPopup(this)"><img src="anh11.jpg" onclick="openPopup(this)"><img src="anh12.jpg" onclick="openPopup(this)"><img src="anh13.jpg" onclick="openPopup(this)"><img src="anh14.jpg" onclick="openPopup(this)"><img src="anh15.jpg" onclick="openPopup(this)"><img src="anh16.jpg" onclick="openPopup(this)"><img src="anh17.jpg" onclick="openPopup(this)"><img src="anh18.jpg" onclick="openPopup(this)"><img src="anh19.jpg" onclick="openPopup(this)"><img src="anh20.jpg" onclick="openPopup(this)"><img src="anh21.jpg" onclick="openPopup(this)"><img src="anh22.jpg" onclick="openPopup(this)"><img src="anh23.jpg" onclick="openPopup(this)"><img src="anh24.jpg" onclick="openPopup(this)"><img src="anh25.jpg" onclick="openPopup(this)"><img src="anh26.jpg" onclick="openPopup(this)"><img src="anh27.jpg" onclick="openPopup(this)"><img src="anh28.jpg" onclick="openPopup(this)"><img src="anh29.jpg" onclick="openPopup(this)"><img src="anh30.jpg" onclick="openPopup(this)"><img src="anh31.jpg" onclick="openPopup(this)"><img src="anh32.jpg" onclick="openPopup(this)"><img src="anh33.jpg" onclick="openPopup(this)"><img src="anh34.jpg" onclick="openPopup(this)"><img src="anh35.jpg" onclick="openPopup(this)"><img src="anh36.jpg" onclick="openPopup(this)"><img src="anh37.jpg" onclick="openPopup(this)"><img src="anh38.jpg" onclick="openPopup(this)"><img src="anh39.jpg" onclick="openPopup(this)"><img src="anh40.jpg" onclick="openPopup(this)"><img src="anh1.jpg" onclick="openPopup(this)"><img src="anh2.jpg" onclick="openPopup(this)"><img src="anh3.jpg" onclick="openPopup(this)"><img src="anh4.jpg" onclick="openPopup(this)"><img src="anh5.jpg" onclick="openPopup(this)"><img src="anh6.jpg" onclick="openPopup(this)"><img src="anh7.jpg" onclick="openPopup(this)"><img src="anh8.jpg" onclick="openPopup(this)"><img src="anh9.jpg" onclick="openPopup(this)"><img src="anh10.jpg" onclick="openPopup(this)"><img src="anh11.jpg" onclick="openPopup(this)"><img src="anh12.jpg" onclick="openPopup(this)"><img src="anh13.jpg" onclick="openPopup(this)"><img src="anh14.jpg" onclick="openPopup(this)"><img src="anh15.jpg" onclick="openPopup(this)"><img src="anh16.jpg" onclick="openPopup(this)"><img src="anh17.jpg" onclick="openPopup(this)"><img src="anh18.jpg" onclick="openPopup(this)"><img src="anh19.jpg" onclick="openPopup(this)"><img src="anh20.jpg" onclick="openPopup(this)"><img src="anh21.jpg" onclick="openPopup(this)"><img src="anh22.jpg" onclick="openPopup(this)"><img src="anh23.jpg" onclick="openPopup(this)"><img src="anh24.jpg" onclick="openPopup(this)"><img src="anh25.jpg" onclick="openPopup(this)"><img src="anh26.jpg" onclick="openPopup(this)"><img src="anh27.jpg" onclick="openPopup(this)"><img src="anh28.jpg" onclick="openPopup(this)"><img src="anh29.jpg" onclick="openPopup(this)"><img src="anh30.jpg" onclick="openPopup(this)"><img src="anh31.jpg" onclick="openPopup(this)"><img src="anh32.jpg" onclick="openPopup(this)"><img src="anh33.jpg" onclick="openPopup(this)"><img src="anh34.jpg" onclick="openPopup(this)"><img src="anh35.jpg" onclick="openPopup(this)"><img src="anh36.jpg" onclick="openPopup(this)"><img src="anh37.jpg" onclick="openPopup(this)"><img src="anh38.jpg" onclick="openPopup(this)"><img src="anh39.jpg" onclick="openPopup(this)"><img src="anh40.jpg" onclick="openPopup(this)">
+</div>
+</div>
+</div>
+
+<div class="popup" id="popup">
+<span class="close" onclick="closePopup()">✖</span>
+<div id="popupContent"></div>
+</div>
+
+<audio id="bgm" loop>
+<source src="nhac.mp3" type="audio/mpeg">
+</audio>
+
+<script>
+
+/* MỞ PHẦN CHÍNH */
+function openFilm(){
+    document.querySelector(".letter").style.display="none";
+    document.getElementById("mainContent").style.display="block";
+    typeWriter();
+    document.getElementById("bgm").play();
+}
+
+/* CHỮ HIỆN TỪNG CHỮ */
+function typeWriter(){
+    const text="Trạm ký ức của 11/9 năm 2025.";
+    let i=0;
+    function typing(){
+        if(i<text.length){
+            document.getElementById("typingTitle").innerHTML+=text.charAt(i);
+            i++;
+            setTimeout(typing,100);
+        }
+    }
+    typing();
+}
+
+/* TIM BAY */
+function createHeart(){
+    const heart=document.createElement("div");
+    heart.classList.add("heart");
+    heart.innerHTML="🎈";
+    heart.style.left=Math.random()*100+"vw";
+    heart.style.animationDuration=(Math.random()*3+3)+"s";
+    document.body.appendChild(heart);
+    setTimeout(()=>{heart.remove();},6000);
+}
+setInterval(createHeart,400);
+
+/* POPUP */
+function openPopup(element){
+    const popup=document.getElementById("popup");
+    const content=document.getElementById("popupContent");
+    content.innerHTML="";
+    const img=document.createElement("img");
+    img.src=element.src;
+    content.appendChild(img);
+    popup.style.display="flex";
+}
+function closePopup(){
+    document.getElementById("popup").style.display="none";
+}
+</script>
+
+</body>
+</html>
